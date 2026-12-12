@@ -1,0 +1,4 @@
+# raw and clean data are rebuilt by scripts/load_data.py
+data/*.zip
+data/*.csv
+~$*.xlsx
